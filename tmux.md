@@ -53,9 +53,9 @@ tmux split-window -v -t right_node1
 tmux split-window -v -t right_node1
 tmux select-layout even-vertical
 
-tmux send-keys -t right_node1:0.0 'ssh root@right_node1' C-m
-tmux send-keys -t right_node1:0.1 'ssh root@right_node1' C-m
-tmux send-keys -t right_node1:0.2 'ssh root@right_node1' C-m
+tmux send-keys -t right_node1:0.0 'ssh root@node1' C-m
+tmux send-keys -t right_node1:0.1 'ssh root@node1' C-m
+tmux send-keys -t right_node1:0.2 'ssh root@node1' C-m
 
 tmux new-session -t right_node1 -s left_node1 -d
 
@@ -63,8 +63,8 @@ tmux new-window -t left_node1
 tmux split-window -v -t left_node1
 tmux select-layout even-vertical
 
-tmux send-keys -t left_node1:1.0 'ssh root@right_node1' C-m
-tmux send-keys -t left_node1:1.1 'ssh root@right_node1' C-m
+tmux send-keys -t left_node1:1.0 'ssh root@node1' C-m
+tmux send-keys -t left_node1:1.1 'ssh root@node1' C-m
 
 #tmux attach -t right_node1
 ```
