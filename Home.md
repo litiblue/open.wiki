@@ -1,2 +1,3 @@
 - [[Study English]]
 - [[tmux]]
+- [[Information Theory]]
